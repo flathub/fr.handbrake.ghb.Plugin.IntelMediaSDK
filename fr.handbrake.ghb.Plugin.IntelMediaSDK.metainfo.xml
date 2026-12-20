@@ -8,7 +8,7 @@
     <p>
     QSV uses dedicated media processing features embedded in Intel graphics 
     hardware to accelerate encoding of video.  Encoder codecs supported
-    by HandBrake are h.264 (8 bit) and h.265 (8 and 10 bit).
+    by HandBrake are h.264, h.265, AV1 and VP9
     </p>
 </description>
   <url type="homepage">https://github.com/Intel-Media-SDK/MediaSDK</url>
